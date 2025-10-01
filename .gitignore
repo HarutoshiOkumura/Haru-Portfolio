@@ -1,0 +1,51 @@
+
+# Node
+node_modules/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Next.js
+.next/
+out/
+.vercel/
+
+# TypeScript
+# Keep next-env.d.ts committed
+*.tsbuildinfo
+
+# Build outputs
+dist/
+build/
+
+# Testing artifacts
+coverage/
+.playwright/
+playwright-report/
+test-results/
+
+# Environment files (keep .env.example if you add one)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS
+.DS_Store
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+.history/
+*.sublime-project
+*.sublime-workspace
+
+# Caches
+.cache/
+.swc/
+turbo/
